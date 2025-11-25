@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Links Importantes</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        #links {
+            display: none;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            background-color: #007bff;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        a {
+            display: block;
+            margin: 10px 0;
+            font-size: 18px;
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Links Úteis</h2>
+
+<button onclick="document.getElementById('links').style.display='block'">
+    Mostrar Links
+</button>
+
+<div id="links">
+    <a href="https://app.promptinf.com.br/helpdesknew/wwpbaseobjects.seclogin.aspx" target="_blank">Link 1 - Helpdesk Login</a>
+
+    <a href="https://app.promptinf.com.br/TimesheetV4/gamexamplelogin.aspx" target="_blank">Link 2 - Timesheet</a>
+
+    <a href="https://promptlocal.sharepoint.com/:x:/r/IFS/_layouts/15/doc2.aspx?sourcedoc=%7BD6B632A1-8DE6-472E-BDDB-CE2D936F088B%7D&file=Controle%20das%20Agendas%202024.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1&ct=1731590222565&wdOrigin=OFFICECOM-WEB.MAIN" target="_blank">Link 3 - Controle das Agendas</a>
+</div>
+
+</body>
+</html>
